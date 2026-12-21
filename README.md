@@ -116,4 +116,4 @@ LAMMPS-Zed/
 
 ## 许可
 
-MIT
+[MITNC-1.0](LICENSE)
