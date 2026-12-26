@@ -1,5 +1,7 @@
 # LAMMPS for Zed
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 [Zed](https://zed.dev) 编辑器的 LAMMPS `.in` 输入脚本扩展，包含 **Tree-sitter 语法高亮** 和 **LSP 智能语言服务**。
 
 ## 功能
@@ -116,4 +118,4 @@ LAMMPS-Zed/
 
 ## 许可
 
-[MITNC-1.0](LICENSE)
+[MITNC-1.1](LICENSE)

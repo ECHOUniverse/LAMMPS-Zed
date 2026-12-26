@@ -1,5 +1,7 @@
 # LAMMPS for Zed
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 A [Zed](https://zed.dev) editor extension for LAMMPS `.in` input scripts, featuring **Tree-sitter syntax highlighting** and **LSP-powered intelligent language services**.
 
 ## Features
@@ -116,4 +118,4 @@ LAMMPS-Zed/
 
 ## License
 
-[MITNC-1.0](LICENSE)
+[MITNC-1.1](LICENSE)
