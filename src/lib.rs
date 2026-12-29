@@ -158,7 +158,7 @@ fn try_download_binary() -> Option<String> {
     let binary_name = format!("lammps-lsp-{}-{}{}", os_str, arch_str, ext);
 
     let release = zed::latest_github_release(
-        "ECHOUniverse/LAMMPS-Zed",
+        "ekolyn/LAMMPS-Zed",
         zed::GithubReleaseOptions {
             require_assets: true,
             pre_release: false,

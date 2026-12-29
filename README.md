@@ -46,7 +46,7 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 rustup target add wasm32-wasip2
 
 # 3. 克隆仓库
-git clone https://github.com/ECHOUniverse/LAMMPS-Zed.git
+git clone https://github.com/ekolyn/LAMMPS-Zed.git
 cd LAMMPS-Zed
 
 # 4. 编译并安装 LSP 二进制
@@ -112,7 +112,7 @@ LAMMPS-Zed/
 
 ## 依赖
 
-- [tree-sitter-lammps](https://github.com/ECHOUniverse/tree-sitter-lammps) v0.0.8
+- [tree-sitter-lammps](https://github.com/ekolyn/tree-sitter-lammps) v0.0.8
 - [tower-lsp-server](https://crates.io/crates/tower-lsp-server) v0.23
 - Rust 工具链 1.85+
 

@@ -46,7 +46,7 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 rustup target add wasm32-wasip2
 
 # 3. Clone the repository
-git clone https://github.com/ECHOUniverse/LAMMPS-Zed.git
+git clone https://github.com/ekolyn/LAMMPS-Zed.git
 cd LAMMPS-Zed
 
 # 4. Build and install LSP binary
@@ -112,7 +112,7 @@ LAMMPS-Zed/
 
 ## Dependencies
 
-- [tree-sitter-lammps](https://github.com/ECHOUniverse/tree-sitter-lammps) v0.0.8
+- [tree-sitter-lammps](https://github.com/ekolyn/tree-sitter-lammps) v0.0.8
 - [tower-lsp-server](https://crates.io/crates/tower-lsp-server) v0.23
 - Rust toolchain 1.85+
 
